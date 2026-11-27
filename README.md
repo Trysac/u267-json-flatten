@@ -1,7 +1,6 @@
 # json-flatten
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-json-flatten)](https://pypi.org/project/trysac-json-flatten/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-json-flatten)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Flatten nested JSON records into relational tables: dotted columns for objects, child tables with parent keys for arrays, deterministic column order and RFC 4180 CSV output
 
@@ -11,10 +10,12 @@ Nested JSON from APIs and event logs has to land in spreadsheets, SQL tables or 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-json-flatten
+pip install "git+https://github.com/Trysac/u267-json-flatten"
 # or
-uv add trysac-json-flatten
+uv add "git+https://github.com/Trysac/u267-json-flatten"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
